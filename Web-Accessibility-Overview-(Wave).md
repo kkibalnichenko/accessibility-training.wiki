@@ -10,6 +10,7 @@
 
 ## 8 Alternative text issues (Alt text needs to be added):
 ![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/e28f00e3-bd70-40e1-8d95-5938335b6219)
+![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/875266e8-ecd6-40ad-ab32-6818c450ed20)
 
 ## 6 Form issues (labels need to be added to the form controls)
 * labels need to be added to the 5 form controls

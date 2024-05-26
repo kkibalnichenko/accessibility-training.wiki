@@ -7,50 +7,32 @@
 * The 'Home' link contains the redundant link to the same page URL
 
 ## 8 Alternative text issues (Alt text needs to be added):
-* <img src="./images/IMG_5067_72DPI-RGB_.jpg">
-* <img src="./images/iStock_73271969_web.jpg">
-* <img src="./images/customer-story-1.jpg">
-* <img src="./images/customer-story-2.jpg">
-* <img src="./images/access.jpg" width="350" height="250">
-* <img src="./images/images.jpg" width="350" height="250">
-* <img src="https://source.unsplash.com/random/?sig=2">
-* <img src="https://source.unsplash.com/random/?sig=1">
+![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/e28f00e3-bd70-40e1-8d95-5938335b6219)
 
 ## 6 Form issues (labels need to be added to the form controls)
-* <input class="input">
-* <input class="input" type="text" placeholder="Text input">
-* <input class="input is-success" type="text">
-* <input class="input is-danger" type="email" placeholder="Email input" value="hello@">
-* <textarea class="textarea" placeholder="Textarea"></textarea>
+* labels need to be added to the 5 form controls
+![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/029fd491-d7e6-49ae-91fb-2828ba4f0228)
 * 3 form labels are not associated with a form control
+![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/ab142a70-8850-4eb6-b728-eb1a73f00081)
 
-## Select element issues (labels need to be added to the select elements)
-* <select>
+## Select element issues
+* labels need to be added to the select elements
+![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/7f5971e0-0abc-4839-bde5-f4736a3895fd)
 
-## 3 Buttons issues (descriptive text needs to be added to present to screen reader users to indicate the function of the button)
-* <button class="navbar-mobile-button" data-target="navbarMenu">
-* <button class="modal-close" data-target="modal-card"></button>
-* <button class="modal-close" data-target="modal-image"></button>
+## 3 Buttons issues 
+* descriptive text needs to be added to present to screen reader users to indicate the function of the button
+![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/c4a10a26-2fc5-4f68-ad17-54713923c49c)
 
 ## 14 Color contrast issues - low contrast between text and background colors
-* <a class="button button-primary">
-* <div class="title title-2 text-center is-light">
-* <div class="subtitle text-center is-light">
-* <span class="tab" id="team">
-* <span class="tab" id="video">
-* <button class="button button-primary modal-button" data-target="modal-image">
-* <span class="button button-primary modal-button" data-target="modal-card">
-* <button class="button button-primary">
-* <button class="button button-secondary">
-* <a href="https://www.w3.org/TR/WCAG22/">
-* <a href="#">
-* <a href="https://www.w3.org/WAI/ARIA/apg/patterns/">
-* <a href="#">
-* <a href="http://opensource.org/licenses/mit-license.php">
+* the contrast between the text color and the background color needs to be increased
+![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/668adab7-369c-450a-adc0-269be34d0af1)
 
 ## 5 Orphaned form label alerts - the form label is not correctly associated with a form control
+![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/89a21b7a-8d26-489e-9d15-48e71d7f88a3)
 
 ## Tables related issues - A table layout is present
+![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/57cf3be7-45ed-43f9-99be-1b9be2e0f972)
 
 ## Fieldset issue - A checkboxe button is not enclosed in a fieldset
+
 ![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/c310ed6c-88e3-41c8-8215-02e86c9c773e)

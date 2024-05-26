@@ -40,3 +40,6 @@
 ![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/57cf3be7-45ed-43f9-99be-1b9be2e0f972)
 
 ## Fieldset issue - A checkboxe button is not enclosed in a fieldset
+
+## Custom interactive controls issues
+* only 'contact us' form's elements are displaying a focus indicator, the rest of the page elements (buttons, links, ect) don't display

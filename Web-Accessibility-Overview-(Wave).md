@@ -1,5 +1,7 @@
 # Wave evaluation tool
 
+![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/c310ed6c-88e3-41c8-8215-02e86c9c773e)
+
 ## General page issue
 * The language of the whole page is not identified
 * Page regions or ARIA landmarks are not provided
@@ -11,12 +13,15 @@
 
 ## 6 Form issues (labels need to be added to the form controls)
 * labels need to be added to the 5 form controls
+
 ![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/029fd491-d7e6-49ae-91fb-2828ba4f0228)
 * 3 form labels are not associated with a form control
+
 ![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/ab142a70-8850-4eb6-b728-eb1a73f00081)
 
 ## Select element issues
 * labels need to be added to the select elements
+
 ![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/7f5971e0-0abc-4839-bde5-f4736a3895fd)
 
 ## 3 Buttons issues 
@@ -34,5 +39,3 @@
 ![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/57cf3be7-45ed-43f9-99be-1b9be2e0f972)
 
 ## Fieldset issue - A checkboxe button is not enclosed in a fieldset
-
-![image](https://github.com/kkibalnichenko/accessibility-training/assets/114336623/c310ed6c-88e3-41c8-8215-02e86c9c773e)
